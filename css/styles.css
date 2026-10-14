@@ -168,8 +168,9 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     gap: var(--sp-md);
 }
 .nav-links a {
+    font-family: var(--font-serif);
     color: rgba(242, 238, 230, 0.8);
-    font-size: 0.875rem;
+    font-size: 1.1rem;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     position: relative;
@@ -353,7 +354,13 @@ input:focus, textarea:focus { outline: none; border-color: var(--c-brass); backg
 .site-footer { padding: var(--sp-md) 0; border-top: 1px solid rgba(255,255,255,0.05); text-align: center; }
 .footer-logo { display: block; font-size: 1.5rem; margin-bottom: var(--sp-sm); }
 .footer-nav { display: flex; justify-content: center; gap: var(--sp-sm); margin-bottom: var(--sp-sm); }
-.footer-nav a { font-size: 0.875rem; text-transform: uppercase; color: rgba(242, 238, 230, 0.6); }
+.footer-nav a { 
+    font-family: var(--font-serif);
+    font-size: 1rem; 
+    text-transform: uppercase; 
+    letter-spacing: 0.05em;
+    color: rgba(242, 238, 230, 0.6); 
+}
 .footer-nav a:hover { color: var(--c-brass); }
 .copyright { font-size: 0.75rem; color: rgba(242, 238, 230, 0.4); }
 
