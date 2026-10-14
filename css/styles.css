@@ -319,7 +319,7 @@ blockquote footer { font-size: 0.875rem; text-transform: uppercase; letter-spaci
 .video-facade iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
 
 .photo-grid img {
-    width: 100%; aspect-ratio: 1/1; object-fit: cover;
+    width: 100%; aspect-ratio: 16/9; object-fit: cover;
     cursor: zoom-in; transition: transform var(--ts-fast);
 }
 .photo-grid img:hover { transform: scale(1.02); }

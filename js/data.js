@@ -50,7 +50,7 @@ const videos = [
 
 // Gallery Images (Place in /assets/images/)
 const gallery = [
-    { src: "assets/images/gallery-1.jpg", alt: "Arvin performing solo at festival" },
-    { src: "assets/images/gallery-2.jpg", alt: "Brassquake Quintet performance" },
-    { src: "assets/images/gallery-3.jpg", alt: "Portrait with trumpet" }
+    { src: "assets/images/Fifths.jpg", alt: "Arvin performing with the Imperfect Fifths Brass Band" },
+    { src: "assets/images/Maze Photo.jpg", alt: "Maze ensemble photo" },
+    { src: "assets/images/Arvin & Andrew.jpg", alt: "Arvin next to his friend Andrew" }
 ];
