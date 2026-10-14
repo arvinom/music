@@ -186,8 +186,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
 .nav-links a:hover::after, .nav-links a.active::after {
     transform: scaleX(1); transform-origin: left;
 }
-.nav-socials a { color: var(--c-text-light); margin-left: var(--sp-sm); font-size: 0.875rem; opacity: 0.8; }
-.nav-socials a:hover { opacity: 1; color: var(--c-brass); }
 
 /* Mobile Menu */
 .menu-toggle { display: none; z-index: 101; width: 30px; height: 20px; position: relative; }
