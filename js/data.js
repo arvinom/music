@@ -6,35 +6,23 @@
 // Format: YYYY-MM-DD (automatically sorted into Upcoming or Past based on today's date)
 const performances = [
     {
-        date: "2026-11-15",
-        event: "Toronto Youth Wind Orchestra Fall Concert",
-        venue: "Toronto, ON",
+        date: "2026-11-27",
+        event: "Toronto Youth Wind Orchestra November Concert",
+        venue: "Meridian Arts Centre, Toronto, ON",
         role: "Trumpet"
     },
     {
-        date: "2026-12-10",
-        event: "Maze Ensemble Winter Showcase",
-        venue: "Aurora, ON",
-        role: "Trumpet & Piano"
+        date: "2026-12-02",
+        event: "GWW Winter Concert Night 2",
+        venue: "New Roads Performing Arts Centre, Newmarket, ON",
+        role: "Trumpet"
     },
     {
-        date: "2026-05-20",
-        event: "Ontario Band Association Provincial Band Festival",
-        venue: "Toronto, ON",
-        role: "Symphonic Band - Silver+ Award"
+        date: "2026-12-01",
+        event: "GWW Winter Concert Night 1",
+        venue: "New Roads Performing Arts Centre, Newmarket, ON",
+        role: "Trumpet"
     },
-    {
-        date: "2026-04-12",
-        event: "OBA Jazz Festival",
-        venue: "Toronto, ON",
-        role: "Jazz Doctors - Gold Award"
-    },
-    {
-        date: "2025-05-15",
-        event: "OBA Provincial Band Festival",
-        venue: "Toronto, ON",
-        role: "Concert Band - Gold Award"
-    }
 ];
 
 // YouTube Video IDs (the part after v= in a YouTube URL)
