@@ -27,9 +27,9 @@ const performances = [
 
 // YouTube Video IDs (the part after v= in a YouTube URL)
 const videos = [
-    { id: "zFm2pzB0TbY", title: "The Second Movement From Haydn's Trumpet Concerto" },
-    { id: "Rs1Ba60voE8", title: "'La La Land', Played By Brassquake" },
-    { id: "hFeYe3W4uUc", title: "'The 12 Days Of Christmas', Played By Brassquake" },
+    { id: "zFm2pzB0TbY", title: "Haydn Trumpet Concerto, Mvt. II" },
+    { id: "Rs1Ba60voE8", title: "La La Land — Brassquake" },
+    { id: "hFeYe3W4uUc", title: "12 Days of Christmas — Brassquake" }
 ];
 
 // Gallery Images (stored in assets/images/)

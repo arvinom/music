@@ -22,14 +22,3 @@ Ensure your project folder looks like this:
         ├── gallery-1.jpg
         ├── gallery-2.jpg
         └── gallery-3.jpg
-
-        <!-- PULL-QUOTE DIVIDER -->
-        <section class="quote-divider bg-sand section-padding">
-            <div class="container reveal">
-                <blockquote>
-                    <!-- PLACEHOLDER: replace with a real quote & attribution (or delete this <section>) -->
-                    <p>"[PLACEHOLDER QUOTE - A powerful sentence about musicality, dedication, or tone from a mentor.]"</p>
-                    <footer>— <cite>[NAME, TITLE]</cite></footer>
-                </blockquote>
-            </div>
-        </section>

@@ -184,7 +184,7 @@ document.addEventListener("DOMContentLoaded", () => {
         reveals.forEach(el => el.classList.add("active"));
     }
 
-    // --- 5. Render Performances (auto-sorted into Upcoming / Past by today's date) ---
+    // --- 5. Performances Helpers ---
     function getTodayISO() {
         const now = new Date();
         return [
@@ -246,32 +246,12 @@ document.addEventListener("DOMContentLoaded", () => {
         container.appendChild(fragment);
     }
 
-    if (typeof performances !== "undefined") {
-        const today = getTodayISO();
-        const upcoming = performances
-            .filter(p => p.date >= today)
-            .sort((a, b) => a.date.localeCompare(b.date)); // Soonest first
-        const past = performances
-            .filter(p => p.date < today)
-            .sort((a, b) => b.date.localeCompare(a.date)); // Most recent first
-
-        renderPerformanceList(
-            document.getElementById("upcoming-list"),
-            upcoming,
-            "New dates coming soon. Follow along for updates."
-        );
-        renderPerformanceList(
-            document.getElementById("past-list"),
-            past,
-            "No past performances listed yet."
-        );
-    }
-
-    // --- 6. Tabs Logic (Click + Arrow Keys) ---
+    // --- 5. Tabs Logic (Click + Arrow Keys) ---
     const tabBtns = Array.from(document.querySelectorAll(".tab-btn"));
     const tabPanels = document.querySelectorAll(".tab-panel");
 
     function activateTab(btn) {
+        if (!btn) return;
         tabBtns.forEach(b => {
             b.classList.remove("active");
             b.setAttribute("aria-selected", "false");
@@ -297,10 +277,40 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 
+    // --- 6. Render Performances (auto-sorted into Upcoming / Past by today's date) ---
+    if (typeof performances !== "undefined") {
+        const today = getTodayISO();
+        const upcoming = performances
+            .filter(p => p.date >= today)
+            .sort((a, b) => a.date.localeCompare(b.date)); // Soonest first
+        const past = performances
+            .filter(p => p.date < today)
+            .sort((a, b) => b.date.localeCompare(a.date)); // Most recent first
+
+        renderPerformanceList(
+            document.getElementById("upcoming-list"),
+            upcoming,
+            "New dates coming soon. Follow along for updates."
+        );
+        renderPerformanceList(
+            document.getElementById("past-list"),
+            past,
+            "No past performances listed yet."
+        );
+
+        // Automatically open Past when there are no upcoming performances yet
+        if (upcoming.length === 0 && past.length > 0) {
+            activateTab(document.getElementById("tab-past"));
+        }
+    }
+
     // --- 7. Render Media & Click-to-Play Video Facades ---
     const videoGrid = document.getElementById("video-grid");
     if (typeof videos !== "undefined" && videoGrid) {
         videos.forEach(v => {
+            const card = document.createElement("div");
+            card.className = "video-card";
+
             const facadeBtn = document.createElement("button");
             facadeBtn.type = "button";
             facadeBtn.className = "video-facade";
@@ -343,7 +353,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 facadeBtn.replaceWith(wrapper);
             }, { once: true });
 
-            videoGrid.appendChild(facadeBtn);
+            const caption = document.createElement("p");
+            caption.className = "video-caption";
+            caption.textContent = v.title;
+
+            card.append(facadeBtn, caption);
+            videoGrid.appendChild(card);
         });
     }
 

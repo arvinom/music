@@ -6,12 +6,19 @@
     <title>Arvin Omidvar | Trumpet</title>
     <meta name="description" content="Portfolio of Arvin Omidvar, a classical and solo trumpet performer based in Aurora, Ontario.">
 
-    <!-- Open Graph / Social (PLACEHOLDERS: update once your domain & share image are live) -->
+    <!-- Open Graph / Social Link Previews -->
     <meta property="og:title" content="Arvin Omidvar | Trumpet">
     <meta property="og:description" content="Portfolio of Arvin Omidvar, a classical and solo trumpet performer based in Aurora, Ontario.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://arvinomidvar.com">
-    <meta property="og:image" content="https://arvinomidvar.com/assets/images/social-share.jpg">
+    <meta property="og:url" content="https://arvinom.github.io/music/">
+    <meta property="og:image" content="https://arvinom.github.io/music/assets/images/arvin-solo.jpg">
+    <meta property="og:image:alt" content="Arvin Omidvar performing on trumpet">
+
+    <!-- Twitter / X Link Preview -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Arvin Omidvar | Trumpet">
+    <meta name="twitter:description" content="Portfolio of Arvin Omidvar, a classical and solo trumpet performer based in Aurora, Ontario.">
+    <meta name="twitter:image" content="https://arvinom.github.io/music/assets/images/arvin-solo.jpg">
 
     <!-- Fonts: Cormorant Garamond (Serif) & Inter (Sans-Serif) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,14 +28,18 @@
     <link rel="stylesheet" href="css/styles.css">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-    <!-- JSON-LD Structured Data (PLACEHOLDER: update url if your domain differs) -->
+    <!-- JSON-LD Structured Data -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Arvin Omidvar",
       "jobTitle": "Trumpeter",
-      "url": "https://arvinomidvar.com",
+      "url": "https://arvinom.github.io/music/",
+      "sameAs": [
+        "https://www.instagram.com/arvin.tpt/",
+        "https://www.youtube.com/@arvinomidvar645"
+      ],
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Aurora",
@@ -50,6 +61,7 @@
             <nav id="main-nav" aria-label="Main navigation">
                 <ul class="nav-links">
                     <li><a href="#about">About</a></li>
+                    <li><a href="#ensembles">Ensembles</a></li>
                     <li><a href="#performances">Performances</a></li>
                     <li><a href="#media">Media</a></li>
                     <li><a href="#contact">Contact</a></li>
@@ -62,13 +74,16 @@
         <!-- HERO SECTION -->
         <section id="hero">
             <div class="hero-bg">
-                <!-- PLACEHOLDER: add a hero image and update the src below -->
                 <img src="assets/images/arvin-solo.jpg" alt="Arvin Omidvar performing on trumpet" fetchpriority="high" decoding="async">
                 <div class="hero-overlay"></div>
             </div>
             <div class="hero-content reveal">
                 <h1>Arvin Omidvar</h1>
-                <p class="tagline">"Just a guy who likes music"</p>
+                <p class="tagline">Trumpeter &middot; Aurora, Ontario</p>
+                <div class="hero-actions">
+                    <a href="#media" class="btn btn-primary">Watch &amp; Listen</a>
+                    <a href="#contact" class="btn btn-outline-light">Contact</a>
+                </div>
             </div>
             <a href="#about" class="scroll-cue" aria-label="Scroll down">
                 <span class="scroll-arrow"></span>
@@ -88,13 +103,13 @@
 
                         <p>He actively studies under the renowned Bob Gray, a distinguished trumpeter and educator. Having a defined presence in the Greater Toronto Area youth music scene, Arvin has performed with a variety of ensembles, including the Toronto Youth Wind Orchestra, the Jack Long National Honour Band, and the Ontario Provincial Honour Band.</p>
 
-                        <p>Beyond traditional large ensembles, Arvin embraces chamber music. He is the creator of the brass quintet <em>Brassquake</em> and the Persian ensemble <em>Maze</em>, both of which were created many years ago in his town of Aurora. Driven by both his love for classical music and everything else inbetween, he continues to refine his artistic voice and presence.</p>
+                        <p>Beyond traditional large ensembles, Arvin embraces chamber music. He is the creator of the brass quintet <em>Brassquake</em> and the Persian ensemble <em>Maze</em>, both of which were created many years ago in his town of Aurora. Driven by both his love for classical music and everything else in between, he continues to refine his artistic voice and presence.</p>
                     </div>
 
                     <div class="highlights">
                         <h3 class="eyebrow">Recent Highlights</h3>
                         <ul>
-                            <li>Jack Long National National Honour Band - May 2026</li>
+                            <li>Jack Long National Honour Band - May 2026</li>
                             <li>Ontario Provincial Honour Band - November 2026</li>
                             <li>Toronto Youth Wind Orchestra Concert - November 2026</li>
                         </ul>
@@ -103,7 +118,27 @@
             </div>
         </section>
 
-        <!-- QUOTE DIVIDER -->
+        <!-- ENSEMBLES SPOTLIGHT -->
+        <section id="ensembles" class="bg-sand section-padding">
+            <div class="container reveal">
+                <h2 class="section-title">Ensembles</h2>
+                <div class="ensemble-grid">
+                    <article class="ensemble-card">
+                        <p class="eyebrow">Brass Quintet &middot; Creator</p>
+                        <h3 class="ensemble-name">Brassquake</h3>
+                        <p class="ensemble-desc">Founded in Aurora, Brassquake brings together a selection of classical brass quintet repertoire, contemporary scores, and pop arrangements for concerts, live events, and diverse audiences.</p>
+                        <a href="#contact" class="ensemble-link">Inquire for bookings &rarr;</a>
+                    </article>
+
+                    <article class="ensemble-card">
+                        <p class="eyebrow">Persian Ensemble &middot; Creator</p>
+                        <h3 class="ensemble-name">Maze</h3>
+                        <p class="ensemble-desc">Created in Aurora, Maze showcases traditional Persian music to stages across the region, exploring a wide range of styles and presenting captivating performances for an audience.</p>
+                        <a href="#contact" class="ensemble-link">Inquire for bookings &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
 
         <!-- PERFORMANCES SECTION -->
         <section id="performances" class="bg-cream section-padding">
@@ -135,12 +170,14 @@
                 <h2 class="section-title">Media</h2>
 
                 <!-- Videos (Click-to-play facades) -->
+                <h3 class="eyebrow">Recordings</h3>
                 <div id="video-grid" class="video-grid">
                     <!-- Populated by JS -->
                 </div>
 
                 <!-- Photos -->
-                <div id="photo-grid" class="photo-grid mt-loose">
+                <h3 class="eyebrow mt-loose">Gallery</h3>
+                <div id="photo-grid" class="photo-grid">
                     <!-- Populated by JS -->
                 </div>
             </div>
@@ -153,7 +190,6 @@
                 <p class="contact-intro">For bookings, lessons, collaborations, or questions, please reach out.</p>
 
                 <div class="contact-grid">
-                    <!-- PLACEHOLDER: replace YOUR_FORM_ID with your real Formspree form ID -->
                     <form id="contact-form" action="https://formspree.io/f/xnpvgdad" method="POST">
                         <div class="form-group">
                             <label for="name">Name</label>
@@ -164,6 +200,16 @@
                             <input type="email" id="email" name="email" autocomplete="email" required>
                         </div>
                         <div class="form-group">
+                            <label for="topic">Topic</label>
+                            <select id="topic" name="topic">
+                                <option value="Performance / Hiring">Performance / Hiring</option>
+                                <option value="Ensemble Booking">Ensemble Booking</option>
+                                <option value="Trumpet Lessons">Trumpet Lessons</option>
+                                <option value="Collaboration">Collaboration</option>
+                                <option value="General Inquiry">General Inquiry</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
                             <label for="message">Message</label>
                             <textarea id="message" name="message" rows="5" required></textarea>
                         </div>
@@ -171,13 +217,39 @@
                         <p id="form-status" class="form-status" aria-live="polite"></p>
                     </form>
 
-                    <div>
-                        <h3 class="eyebrow">Connect</h3>
-                        <!-- PLACEHOLDER: replace with your real profile URLs -->
-                        <ul class="social-list">
-                            <li><a href="https://www.instagram.com/arvin.tpt/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                            <li><a href="https://www.youtube.com/@arvinomidvar645" target="_blank" rel="noopener noreferrer">YouTube</a></li>
-                        </ul>
+                    <div class="contact-details">
+                        <div class="contact-block">
+                            <h3 class="eyebrow">Location</h3>
+                            <p class="contact-meta">Aurora &amp; Greater Toronto Area, ON</p>
+                        </div>
+
+                        <div class="contact-block">
+                            <h3 class="eyebrow">Available For</h3>
+                            <ul class="availability-list">
+                                <li>Solo &amp; Event Performances</li>
+                                <li>Orchestral Ringing &amp; Assistance</li>
+                                <li>Chamber Performances Provided By Brassquake &amp; Maze</li>
+                                <li>Private Trumpet Lessons</li>
+                            </ul>
+                        </div>
+
+                        <div class="contact-block">
+                            <h3 class="eyebrow">Connect</h3>
+                            <ul class="social-list">
+                                <li>
+                                    <a href="https://www.instagram.com/arvin.tpt/" target="_blank" rel="noopener noreferrer">
+                                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                                        <span>Instagram</span>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="https://www.youtube.com/@arvinomidvar645" target="_blank" rel="noopener noreferrer">
+                                        <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                                        <span>YouTube</span>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -189,6 +261,7 @@
             <a href="#hero" class="footer-logo">Arvin Omidvar</a>
             <nav class="footer-nav" aria-label="Footer navigation">
                 <a href="#about">About</a>
+                <a href="#ensembles">Ensembles</a>
                 <a href="#performances">Performances</a>
                 <a href="#media">Media</a>
                 <a href="#contact">Contact</a>
