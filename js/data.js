@@ -27,8 +27,9 @@ const performances = [
 
 // YouTube Video IDs (the part after v= in a YouTube URL)
 const videos = [
-    { id: "Rs1Ba60voE8", title: "'La La Land', Played By Brassquake!" },
-    { id: "hFeYe3W4uUc", title: "'The 12 Days Of Christmas', Played By Brassquake!" }
+    { id: "Rs1Ba60voE8", title: "'La La Land', Played By Brassquake" },
+    { id: "hFeYe3W4uUc", title: "'The 12 Days Of Christmas', Played By Brassquake" },
+    { id: "zFm2pzB0TbY", title: "The Second Movement From Haydn's Trumpet Concerto" },
 ];
 
 // Gallery Images (stored in assets/images/)
@@ -36,5 +37,5 @@ const gallery = [
     { src: "assets/images/fifths.jpg", alt: "Arvin performing with the Imperfect Fifths Brass Band" },
     { src: "assets/images/maze-photo.jpg", alt: "Maze ensemble photo" },
     { src: "assets/images/arvin-andrew.jpg", alt: "Arvin next to his friend Andrew" },
-    { src: "assets/images/arvin-brian-sheldon.jpg", alt: "Arvin with his friend Brian after a performance with Robert Sheldon" }
+    { src: "assets/images/arvin-brian-sheldon.jpg", alt: "Arvin with his friend Brian after a performance with Robert Sheldon" },
 ];
