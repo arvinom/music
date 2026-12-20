@@ -254,28 +254,19 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
     transition: opacity var(--ts-fast);
 }
 .scroll-cue:hover { opacity: 1; }
-.mouse {
-    width: 24px;
-    height: 36px;
-    border: 1px solid var(--c-text-light);
-    border-radius: 12px;
+
+.scroll-arrow {
     display: block;
-    position: relative;
+    width: 16px;
+    height: 16px;
+    border-right: 1.5px solid var(--c-text-light);
+    border-bottom: 1.5px solid var(--c-text-light);
+    transform: rotate(45deg);
+    animation: scroll-bounce 1.8s ease-in-out infinite;
 }
-.wheel {
-    width: 2px;
-    height: 6px;
-    background: var(--c-text-light);
-    position: absolute;
-    top: 6px;
-    left: 50%;
-    transform: translateX(-50%);
-    border-radius: 2px;
-    animation: scroll 1.5s infinite;
-}
-@keyframes scroll {
-    0% { transform: translate(-50%, 0); opacity: 1; }
-    100% { transform: translate(-50%, 15px); opacity: 0; }
+@keyframes scroll-bounce {
+    0%, 100% { transform: translateY(0) rotate(45deg); opacity: 0.7; }
+    50% { transform: translateY(8px) rotate(45deg); opacity: 1; }
 }
 
 /* =========================================
@@ -523,5 +514,6 @@ input:focus, textarea:focus { outline: none; border-color: var(--c-brass); backg
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .reveal, .reveal.active { opacity: 1; transform: none; transition: none; }
+    .scroll-arrow { animation: none !important; opacity: 0.85; }
     *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
