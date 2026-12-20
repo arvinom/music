@@ -1,3 +1,91 @@
+// --- 0. Smooth Scroll to Top on Refresh / Reopen ---
+function smoothScrollToTop() {
+    const startY = window.scrollY;
+    if (startY <= 0) return;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+        window.scrollTo(0, 0);
+        return;
+    }
+
+    const duration = Math.min(900, Math.max(450, startY * 0.35));
+    const startTime = performance.now();
+    const html = document.documentElement;
+    let cancelled = false;
+    let rafId = null;
+
+    // Temporarily disable CSS smooth scrolling so per-frame rAF updates don't stutter
+    html.style.scrollBehavior = "auto";
+
+    function cleanup() {
+        html.style.scrollBehavior = "";
+        window.removeEventListener("wheel", cancel);
+        window.removeEventListener("touchstart", cancel);
+        window.removeEventListener("keydown", onKeyCancel);
+    }
+
+    function cancel() {
+        cancelled = true;
+        if (rafId !== null) cancelAnimationFrame(rafId);
+        cleanup();
+    }
+
+    function onKeyCancel(e) {
+        if (["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "].includes(e.key)) {
+            cancel();
+        }
+    }
+
+    window.addEventListener("wheel", cancel, { passive: true });
+    window.addEventListener("touchstart", cancel, { passive: true });
+    window.addEventListener("keydown", onKeyCancel);
+
+    function easeInOutCubic(t) {
+        return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+    }
+
+    function step(now) {
+        if (cancelled) return;
+        const elapsed = now - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const eased = easeInOutCubic(progress);
+
+        window.scrollTo(0, Math.round(startY * (1 - eased)));
+
+        if (progress < 1) {
+            rafId = requestAnimationFrame(step);
+        } else {
+            cleanup();
+        }
+    }
+
+    rafId = requestAnimationFrame(step);
+}
+
+function resetToTopOnEntry() {
+    if (window.location.hash) {
+        try {
+            history.replaceState(null, "", window.location.pathname + window.location.search);
+        } catch {
+            // Ignore SecurityError on strict file:// contexts
+        }
+    }
+
+    // Wait two frames so browser scroll restoration settles before gliding up
+    requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+            if (window.scrollY > 0) {
+                smoothScrollToTop();
+            }
+        });
+    });
+}
+
+window.addEventListener("load", resetToTopOnEntry);
+window.addEventListener("pageshow", (e) => {
+    if (e.persisted) resetToTopOnEntry();
+});
+
 document.addEventListener("DOMContentLoaded", () => {
     // --- 1. Set Copyright Year ---
     const yearEl = document.getElementById("year");

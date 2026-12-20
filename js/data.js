@@ -34,8 +34,8 @@ const videos = [
 
 // Gallery Images (stored in assets/images/)
 const gallery = [
-    { src: "assets/images/fifths.jpg", alt: "Arvin performing with the Imperfect Fifths Brass Band" },
-    { src: "assets/images/maze-photo.jpg", alt: "Maze ensemble photo" },
-    { src: "assets/images/arvin-andrew.jpg", alt: "Arvin next to his friend Andrew" },
     { src: "assets/images/arvin-brian-sheldon.jpg", alt: "Arvin with his friend Brian after a performance with Robert Sheldon" },
+    { src: "assets/images/arvin-andrew.jpg", alt: "Arvin next to his friend Andrew" },
+    { src: "assets/images/maze-photo.jpg", alt: "Maze ensemble photo" },
+    { src: "assets/images/fifths.jpg", alt: "Arvin performing with the Imperfect Fifths Brass Band" },
 ];
