@@ -447,7 +447,17 @@ document.addEventListener("DOMContentLoaded", () => {
         }
     });
 
-    // --- 9. Contact Form Submission ---
+    // --- 9. Contact Form Topic Pre-Select & Submission ---
+    const topicSelect = document.getElementById("topic");
+    if (topicSelect) {
+        document.querySelectorAll("[data-topic]").forEach(link => {
+            link.addEventListener("click", () => {
+                const targetTopic = link.getAttribute("data-topic");
+                if (targetTopic) topicSelect.value = targetTopic;
+            });
+        });
+    }
+
     const contactForm = document.getElementById("contact-form");
     const formStatus = document.getElementById("form-status");
 
